@@ -1,16 +1,5 @@
 [
   {
-    "id": "picu-bar-2026-12-04",
-    "name": "Picú Bar",
-    "date": "2026-12-05",
-    "time": "00:00",
-    "venue": "Picú Bar Sevilla",
-    "city": "Calle Juan Antonio Cavestany, Sevilla",
-    "image": "eventos/picu-bar-2026-12-04-mx4wpnb0.jpg",
-    "link": "",
-    "note": ""
-  },
-  {
     "id": "2026-11-07-marimandona-n8gk",
     "name": "Marimandona",
     "date": "2026-11-07",
@@ -117,6 +106,17 @@
     "venue": "Capital Salteras",
     "city": "Calle Pablo Iglesias, 7C, 41909 Salteras, Sevilla",
     "image": "eventos/2026-06-13-capital-salteras-7ane-mx4xx7ls.jpg",
+    "link": "",
+    "note": ""
+  },
+  {
+    "id": "picu-bar-2026-12-04",
+    "name": "Picú Bar",
+    "date": "2026-12-05",
+    "time": "00:00",
+    "venue": "Picú Bar Sevilla",
+    "city": "Calle Juan Antonio Cavestany, Sevilla",
+    "image": "eventos/picu-bar-2026-12-04-mx7hvsp0.jpg",
     "link": "",
     "note": ""
   }
