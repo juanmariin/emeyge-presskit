@@ -217,7 +217,8 @@ body.admin .day:hover { background: #181818; }
 @media (max-width: 600px) { .lightbox .prev, .lightbox .next { display: none; } }
 
 /* Downloads */
-.dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 960px) { .dl { grid-template-columns: 1fr 1fr; } }
 .dl a { background: var(--card); border-radius: var(--r); padding: 18px; display: flex; align-items: center; gap: 16px; text-decoration: none; transition: background .12s; }
 .dl a:hover { background: var(--card-hi); }
 .dl .ico { width: 56px; height: 56px; border-radius: 16px; background: var(--lime); color: var(--lime-ink); display: grid; place-items: center; flex: none; }
@@ -410,6 +411,10 @@ footer .wrap { display: flex; align-items: center; justify-content: space-betwee
         <p data-i18n="dl_sub">Para carteles, redes y promoción.</p>
       </div>
       <div class="dl reveal">
+        <a href="descargas/EMEGE_Sesion_Diciembre_26.zip" download>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></div>
+          <div><b data-i18n="dl0">Sesión Diciembre 26</b><span data-i18n="dl0s">6 fotos de estudio · ZIP · 19 MB</span></div>
+        </a>
         <a href="descargas/EMEGE_presskit_fotos_HD.zip" download>
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></div>
           <div><b data-i18n="dl1">Fotos en alta calidad</b><span data-i18n="dl1s">14 fotos + logo · ZIP · 13 MB</span></div>
@@ -630,6 +635,7 @@ footer .wrap { display: flex; align-items: center; justify-content: space-betwee
       tickets: 'Info / tickets', add_cal: 'Add to calendar', map: 'Map',
       gallery_title: 'Gal<span>lery</span>',
       dl_title: 'Down<span>loads</span>', dl_sub: 'For posters, socials and promo.',
+      dl0: 'December 26 Shoot', dl0s: '6 studio photos · ZIP · 19 MB',
       dl1: 'High-res photos', dl1s: '14 photos + logo · ZIP · 13 MB', dl2: 'EME&amp;GE logo', dl2s: 'Transparent PNG',
       quote_title: 'Boo<span>king</span>', quote_sub: 'Tell us about your event and we’ll get back to you on WhatsApp with availability and rates.',
       c_phones: 'Phones',
